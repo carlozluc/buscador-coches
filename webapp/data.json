@@ -1,6 +1,6 @@
 {
-"generado": "2026-12-15T02:34:09.385705+00:00",
-"fecha": "2026-12-15",
+"generado": "2026-12-16T02:37:11.668074+00:00",
+"fecha": "2026-12-16",
 "modelos": [
 {
 "id": "suzuki_scross_vitara",
@@ -753,7 +753,6 @@
 ],
 "fotos": [
 "https://fotos.inventario.pro/coche/2929/3641456/6691b409-b62c-7bbc-9a3c-033427e71a46/40543ad341c7ad9b85737cf1254c2d0f_786650b0da33ee44f8cb72b4c471f700.jpg",
-"https://img.ocasionplus.com/rAmhdYVxX7Ho44NDimegQH1AO5nhfhut8uonlKxALRI/mobilex2ao_auto/aHR0cHM6Ly9mb3Rvcy5lc3RhdGljb3NtZi5jb20vZm90b3NfYW51bmNpb3MvMDAvMjEvNDgvMTAvOTcvMS94MDEuanBnPzE1MzE4NzA4Njc4",
 "https://img.ocasionplus.com/o3xaQN50YjOurbZJAB1W8elToFfzD700GM78W18-XcQ/mobilex2ao_auto/aHR0cHM6Ly9mb3Rvcy5lc3RhdGljb3NtZi5jb20vZm90b3NfYW51bmNpb3MvMDAvMjAvNzUvNTUvNTcvNS94MDEuanBnPzE1MzA5NDQ4ODg0",
 "https://img.ocasionplus.com/9MTXzPuw9z86J4Wy419O8CqsLP4ep1teVWMlenEKL7o/mobilex2ao_auto/aHR0cHM6Ly9mb3Rvcy5lc3RhdGljb3NtZi5jb20vZm90b3NfYW51bmNpb3MvMDAvMjEvNzEvMzYvNzEvMi94MDEuanBnPzE1MzQ2Nzc0NzEx"
 ],
@@ -783,9 +782,9 @@
 "vendedor_tipo": "profesional",
 "garantia_meses": 12,
 "ubicacion": null,
-"puntuacion": 4.19,
+"puntuacion": 4.18,
 "pros": [
-"precio un 16% por debajo de la mediana del mercado (20.600 €)",
+"precio un 15% por debajo de la mediana del mercado (20.450 €)",
 "kilometraje muy bajo para el modelo",
 "año 2022, dentro del rango preferente (2022+)",
 "cambio manual, el recomendado para este modelo",
@@ -793,7 +792,7 @@
 "vendedor profesional"
 ],
 "contras": [],
-"explicacion": "Puntuación 4.2/5. A favor: Precio un 16% por debajo de la mediana del mercado (20.600 €); Kilometraje muy bajo para el modelo; Año 2022, dentro del rango preferente (2022+); Cambio manual, el recomendado para este modelo; Garantía de 12 meses; Vendedor profesional.",
+"explicacion": "Puntuación 4.2/5. A favor: Precio un 15% por debajo de la mediana del mercado (20.450 €); Kilometraje muy bajo para el modelo; Año 2022, dentro del rango preferente (2022+); Cambio manual, el recomendado para este modelo; Garantía de 12 meses; Vendedor profesional.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 264.0,
@@ -841,7 +840,7 @@
 "ubicacion": "Madrid - Alcorcón",
 "puntuacion": 4.16,
 "pros": [
-"precio un 13% por debajo de la mediana del mercado (16.994 €)",
+"precio un 13% por debajo de la mediana del mercado (16.990 €)",
 "kilometraje muy bajo para el modelo",
 "año 2024, dentro del rango preferente (2021+)",
 "cambio manual, el recomendado para este modelo",
@@ -849,7 +848,7 @@
 "vendedor profesional"
 ],
 "contras": [],
-"explicacion": "Puntuación 4.2/5. A favor: Precio un 13% por debajo de la mediana del mercado (16.994 €); Kilometraje muy bajo para el modelo; Año 2024, dentro del rango preferente (2021+); Cambio manual, el recomendado para este modelo; Garantía de 12 meses; Vendedor profesional.",
+"explicacion": "Puntuación 4.2/5. A favor: Precio un 13% por debajo de la mediana del mercado (16.990 €); Kilometraje muy bajo para el modelo; Año 2024, dentro del rango preferente (2021+); Cambio manual, el recomendado para este modelo; Garantía de 12 meses; Vendedor profesional.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 113.0,
@@ -872,7 +871,7 @@
 "nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
 }
 },
-"nuevo_hoy": true,
+"nuevo_hoy": false,
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-12-15T02:33:17.489663+00:00"
@@ -897,7 +896,7 @@
 "ubicacion": null,
 "puntuacion": 4.14,
 "pros": [
-"precio un 12% por debajo de la mediana del mercado (16.994 €)",
+"precio un 12% por debajo de la mediana del mercado (16.990 €)",
 "kilometraje muy bajo para el modelo",
 "año 2022, dentro del rango preferente (2021+)",
 "cambio manual, el recomendado para este modelo",
@@ -905,7 +904,7 @@
 "vendedor profesional"
 ],
 "contras": [],
-"explicacion": "Puntuación 4.1/5. A favor: Precio un 12% por debajo de la mediana del mercado (16.994 €); Kilometraje muy bajo para el modelo; Año 2022, dentro del rango preferente (2021+); Cambio manual, el recomendado para este modelo; Garantía de 12 meses; Vendedor profesional.",
+"explicacion": "Puntuación 4.1/5. A favor: Precio un 12% por debajo de la mediana del mercado (16.990 €); Kilometraje muy bajo para el modelo; Año 2022, dentro del rango preferente (2021+); Cambio manual, el recomendado para este modelo; Garantía de 12 meses; Vendedor profesional.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 256.4,
@@ -1044,6 +1043,63 @@
 "primer_visto": "2026-12-10T23:26:21.839895+00:00"
 },
 {
+"url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-kamiq-kamiq-1-0-tsi-active-70kw-95-suv-y-4x4-manual-2023-149945",
+"web_id": "clicars",
+"modelo_id": "skoda_kamiq",
+"titulo": "Skoda Kamiq 1.0 TSI Active",
+"marca": "Skoda",
+"modelo": "Kamiq",
+"version": "1.0 TSI Active",
+"anio": 2023,
+"km": 4426,
+"precio": 13990.0,
+"combustible": "gasolina",
+"cambio": "manual",
+"etiqueta": null,
+"foto_url": null,
+"vendedor_tipo": "profesional",
+"garantia_meses": null,
+"ubicacion": null,
+"puntuacion": 3.93,
+"pros": [
+"precio un 18% por debajo de la mediana del mercado (16.990 €)",
+"kilometraje muy bajo para el modelo",
+"año 2023, dentro del rango preferente (2021+)",
+"cambio manual, el recomendado para este modelo",
+"vendedor profesional"
+],
+"contras": [
+"sin garantía especificada en el anuncio"
+],
+"explicacion": "Puntuación 3.9/5. A favor: Precio un 18% por debajo de la mediana del mercado (16.990 €); Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2021+); Cambio manual, el recomendado para este modelo; Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
+"financiacion": {
+"oferta_vendedor": {
+"cuota_mensual": 198.0,
+"meses": 72,
+"nota": "Tal como la indica el anuncio"
+},
+"mercado_medio": {
+"cuota_mensual": 198.98,
+"entrada": 2798.0,
+"meses": 72,
+"tae": 0.085,
+"nota": "Supuesto: TAE 8.5%, entrada 20%"
+},
+"prestamo_familiar": {
+"cuota_mensual": 212.56,
+"entrada": 0,
+"meses": 72,
+"interes_anual": 0.03,
+"capital_pendiente_al_final": 0,
+"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
+}
+},
+"nuevo_hoy": true,
+"bajada_precio": false,
+"precio_anterior": null,
+"primer_visto": "2026-12-16T02:36:29.202791+00:00"
+},
+{
 "url": "https://www.autofesa.com/coches-de-ocasion/suzuki/vitara/1-5-dualjet-hybrid-auto-strong-116cv-5p-iva-deducible-parktronic-camara-trasera",
 "web_id": "autofesa",
 "modelo_id": "suzuki_scross_vitara",
@@ -1061,9 +1117,9 @@
 "vendedor_tipo": "profesional",
 "garantia_meses": 12,
 "ubicacion": null,
-"puntuacion": 3.92,
+"puntuacion": 3.91,
 "pros": [
-"precio un 13% por debajo de la mediana del mercado (20.600 €)",
+"precio un 13% por debajo de la mediana del mercado (20.450 €)",
 "kilometraje dentro del rango recomendado",
 "año 2024, dentro del rango preferente (2022+)",
 "cambio automatico, el recomendado para este modelo",
@@ -1071,7 +1127,7 @@
 "vendedor profesional"
 ],
 "contras": [],
-"explicacion": "Puntuación 3.9/5. A favor: Precio un 13% por debajo de la mediana del mercado (20.600 €); Kilometraje dentro del rango recomendado; Año 2024, dentro del rango preferente (2022+); Cambio automatico, el recomendado para este modelo; Garantía de 12 meses; Vendedor profesional.",
+"explicacion": "Puntuación 3.9/5. A favor: Precio un 13% por debajo de la mediana del mercado (20.450 €); Kilometraje dentro del rango recomendado; Año 2024, dentro del rango preferente (2022+); Cambio automatico, el recomendado para este modelo; Garantía de 12 meses; Vendedor profesional.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 289.0,
@@ -1267,6 +1323,62 @@
 "primer_visto": "2026-11-07T11:49:38.346012+00:00"
 },
 {
+"url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-octavia-octavia-1-5-tsi-mhev-selection-dsg7-85kw-115-compacto-automatico-2024-149947",
+"web_id": "clicars",
+"modelo_id": "skoda_kodiaq",
+"titulo": "Skoda Octavia 1.5 TSI MHEV Selection DSG7",
+"marca": "Skoda",
+"modelo": "Octavia",
+"version": "1.5 TSI MHEV Selection DSG7",
+"anio": 2024,
+"km": 35159,
+"precio": 20490.0,
+"combustible": "hibrido_no_enchufable",
+"cambio": "automatico",
+"etiqueta": null,
+"foto_url": null,
+"vendedor_tipo": "profesional",
+"garantia_meses": null,
+"ubicacion": null,
+"puntuacion": 3.74,
+"pros": [
+"kilometraje muy bajo para el modelo",
+"año 2024, dentro del rango preferente (2020+)",
+"cambio automatico, el recomendado para este modelo",
+"vendedor profesional"
+],
+"contras": [
+"sin garantía especificada en el anuncio"
+],
+"explicacion": "Puntuación 3.7/5. A favor: Kilometraje muy bajo para el modelo; Año 2024, dentro del rango preferente (2020+); Cambio automatico, el recomendado para este modelo; Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
+"financiacion": {
+"oferta_vendedor": {
+"cuota_mensual": 287.0,
+"meses": 72,
+"nota": "Tal como la indica el anuncio"
+},
+"mercado_medio": {
+"cuota_mensual": 291.42,
+"entrada": 4098.0,
+"meses": 72,
+"tae": 0.085,
+"nota": "Supuesto: TAE 8.5%, entrada 20%"
+},
+"prestamo_familiar": {
+"cuota_mensual": 311.32,
+"entrada": 0,
+"meses": 72,
+"interes_anual": 0.03,
+"capital_pendiente_al_final": 0,
+"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
+}
+},
+"nuevo_hoy": true,
+"bajada_precio": false,
+"precio_anterior": null,
+"primer_visto": "2026-12-16T02:37:11.653663+00:00"
+},
+{
 "url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-kamiq-kamiq-1-0-tsi-ambition-70kw-95-suv-y-4x4-manual-2023-146167",
 "web_id": "clicars",
 "modelo_id": "skoda_kamiq",
@@ -1340,7 +1452,7 @@
 "vendedor_tipo": "profesional",
 "garantia_meses": null,
 "ubicacion": "Madrid - Alcalá de Henares",
-"puntuacion": 3.71,
+"puntuacion": 3.7,
 "pros": [
 "kilometraje muy bajo para el modelo",
 "año 2023, dentro del rango preferente (2022+)",
@@ -1396,7 +1508,7 @@
 "vendedor_tipo": "profesional",
 "garantia_meses": 12,
 "ubicacion": null,
-"puntuacion": 3.71,
+"puntuacion": 3.67,
 "pros": [
 "kilometraje dentro del rango recomendado",
 "año 2020, dentro del rango preferente (2020+)",
@@ -1490,118 +1602,6 @@
 "primer_visto": "2026-11-07T11:49:38.368537+00:00"
 },
 {
-"url": "https://www.ocasionplus.com/coches-segunda-mano/skoda-kodiaq-15-tsi-ambition-4x2-con-62833km-2022-bo7c5qaa",
-"web_id": "ocasionplus",
-"modelo_id": "skoda_kodiaq",
-"titulo": "Skoda Kodiaq 1.5 TSI Ambition 4x2 (150 CV) 7 Plazas",
-"marca": "Skoda",
-"modelo": "Kodiaq",
-"version": "1.5 TSI Ambition 4x2 (150 CV) 7 Plazas",
-"anio": 2022,
-"km": 62833,
-"precio": 23090.0,
-"combustible": "gasolina",
-"cambio": "manual",
-"etiqueta": "C",
-"foto_url": "https://img.ocasionplus.com/rAmhdYVxX7Ho44NDimegQH1AO5nhfhut8uonlKxALRI/mobilex2ao_auto/aHR0cHM6Ly9mb3Rvcy5lc3RhdGljb3NtZi5jb20vZm90b3NfYW51bmNpb3MvMDAvMjEvNDgvMTAvOTcvMS94MDEuanBnPzE1MzE4NzA4Njc4",
-"vendedor_tipo": "profesional",
-"garantia_meses": null,
-"ubicacion": "Madrid - Villalba P29",
-"puntuacion": 3.63,
-"pros": [
-"kilometraje muy bajo para el modelo",
-"año 2022, dentro del rango preferente (2020+)",
-"cambio manual, el recomendado para este modelo",
-"vendedor profesional"
-],
-"contras": [
-"sin garantía especificada en el anuncio"
-],
-"explicacion": "Puntuación 3.6/5. A favor: Kilometraje muy bajo para el modelo; Año 2022, dentro del rango preferente (2020+); Cambio manual, el recomendado para este modelo; Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
-"financiacion": {
-"oferta_vendedor": {
-"cuota_mensual": 176.0,
-"meses": 72,
-"nota": "Tal como la indica el anuncio"
-},
-"mercado_medio": {
-"cuota_mensual": 328.4,
-"entrada": 4618.0,
-"meses": 72,
-"tae": 0.085,
-"nota": "Supuesto: TAE 8.5%, entrada 20%"
-},
-"prestamo_familiar": {
-"cuota_mensual": 350.82,
-"entrada": 0,
-"meses": 72,
-"interes_anual": 0.03,
-"capital_pendiente_al_final": 0,
-"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
-}
-},
-"nuevo_hoy": false,
-"bajada_precio": false,
-"precio_anterior": null,
-"primer_visto": "2026-12-11T23:53:58.175379+00:00"
-},
-{
-"url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-suzuki-vitara-vitara-1-4t-mild-hybrid-s1-129-suv-y-4x4-manual-2025-149772",
-"web_id": "clicars",
-"modelo_id": "suzuki_scross_vitara",
-"titulo": "Suzuki Vitara 1.4T Mild Hybrid S1",
-"marca": "Suzuki",
-"modelo": "Vitara",
-"version": "1.4T Mild Hybrid S1",
-"anio": 2025,
-"km": 11825,
-"precio": 22290.0,
-"combustible": "hibrido_no_enchufable",
-"cambio": "manual",
-"etiqueta": null,
-"foto_url": null,
-"vendedor_tipo": "profesional",
-"garantia_meses": null,
-"ubicacion": null,
-"puntuacion": 3.62,
-"pros": [
-"kilometraje muy bajo para el modelo",
-"año 2025, dentro del rango preferente (2022+)",
-"cambio manual, el recomendado para este modelo",
-"vendedor profesional"
-],
-"contras": [
-"sin garantía especificada en el anuncio"
-],
-"explicacion": "Puntuación 3.6/5. A favor: Kilometraje muy bajo para el modelo; Año 2025, dentro del rango preferente (2022+); Cambio manual, el recomendado para este modelo; Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
-"financiacion": {
-"oferta_vendedor": {
-"cuota_mensual": 311.0,
-"meses": 72,
-"nota": "Tal como la indica el anuncio"
-},
-"mercado_medio": {
-"cuota_mensual": 317.02,
-"entrada": 4458.0,
-"meses": 72,
-"tae": 0.085,
-"nota": "Supuesto: TAE 8.5%, entrada 20%"
-},
-"prestamo_familiar": {
-"cuota_mensual": 338.67,
-"entrada": 0,
-"meses": 72,
-"interes_anual": 0.03,
-"capital_pendiente_al_final": 0,
-"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
-}
-},
-"nuevo_hoy": false,
-"bajada_precio": false,
-"precio_anterior": null,
-"primer_visto": "2026-12-12T22:40:09.123914+00:00"
-},
-{
 "url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-kamiq-kamiq-1-0-tsi-selection-70kw-95-suv-y-4x4-manual-2024-149867",
 "web_id": "clicars",
 "modelo_id": "skoda_kamiq",
@@ -1652,7 +1652,7 @@
 "nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
 }
 },
-"nuevo_hoy": true,
+"nuevo_hoy": false,
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-12-15T02:33:17.483465+00:00"
@@ -1675,9 +1675,9 @@
 "vendedor_tipo": "profesional",
 "garantia_meses": null,
 "ubicacion": null,
-"puntuacion": 3.52,
+"puntuacion": 3.51,
 "pros": [
-"precio un 18% por debajo de la mediana del mercado (20.600 €)",
+"precio un 17% por debajo de la mediana del mercado (20.450 €)",
 "año 2022, dentro del rango preferente (2022+)",
 "cambio manual, el recomendado para este modelo",
 "vendedor profesional"
@@ -1685,7 +1685,7 @@
 "contras": [
 "sin garantía especificada en el anuncio"
 ],
-"explicacion": "Puntuación 3.5/5. A favor: Precio un 18% por debajo de la mediana del mercado (20.600 €); Año 2022, dentro del rango preferente (2022+); Cambio manual, el recomendado para este modelo; Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
+"explicacion": "Puntuación 3.5/5. A favor: Precio un 17% por debajo de la mediana del mercado (20.450 €); Año 2022, dentro del rango preferente (2022+); Cambio manual, el recomendado para este modelo; Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 239.0,
@@ -1712,6 +1712,60 @@
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-11-30T19:41:09.204231+00:00"
+},
+{
+"url": "https://www.coches.com/coches-segunda-mano/ocasion-suzuki-vitara-129-14t-gle-mild-hybrid.htm?id=Sq1gOQ_gpnHp",
+"web_id": "coches_com",
+"modelo_id": "suzuki_scross_vitara",
+"titulo": "SUZUKI Vitara 1.4T GLE Mild Hybrid 129 en Madrid",
+"marca": "Suzuki",
+"modelo": "Vitara",
+"version": "",
+"anio": 2024,
+"km": 55134,
+"precio": 18990.0,
+"combustible": "hibrido_no_enchufable",
+"cambio": null,
+"etiqueta": null,
+"foto_url": "https://images.coches.com/_ccom_/1fc8c212-2fc8-4fd6-8179-22867f8828a1/23ec1302-6233-4ef9-ae0c-00f2fa359c47.jpg",
+"vendedor_tipo": null,
+"garantia_meses": null,
+"ubicacion": "Madrid",
+"puntuacion": 3.48,
+"pros": [
+"kilometraje muy bajo para el modelo",
+"año 2024, dentro del rango preferente (2022+)"
+],
+"contras": [
+"sin garantía especificada en el anuncio"
+],
+"explicacion": "Puntuación 3.5/5. A favor: Kilometraje muy bajo para el modelo; Año 2024, dentro del rango preferente (2022+). En contra: Sin garantía especificada en el anuncio.",
+"financiacion": {
+"oferta_vendedor": {
+"cuota_mensual": null,
+"meses": 72,
+"nota": "No especificada en el anuncio"
+},
+"mercado_medio": {
+"cuota_mensual": 270.09,
+"entrada": 3798.0,
+"meses": 72,
+"tae": 0.085,
+"nota": "Supuesto: TAE 8.5%, entrada 20%"
+},
+"prestamo_familiar": {
+"cuota_mensual": 288.53,
+"entrada": 0,
+"meses": 72,
+"interes_anual": 0.03,
+"capital_pendiente_al_final": 0,
+"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
+}
+},
+"nuevo_hoy": false,
+"bajada_precio": true,
+"precio_anterior": 19690.0,
+"primer_visto": "2026-11-07T11:48:33.558636+00:00"
 },
 {
 "url": "https://www.coches.com/coches-segunda-mano/ocasion-skoda-kamiq-110-10-tsi-ambition-81kw.htm?id=vP6TCY9rngk1",
@@ -1768,60 +1822,6 @@
 "primer_visto": "2026-11-26T17:16:39.950888+00:00"
 },
 {
-"url": "https://www.coches.com/coches-segunda-mano/ocasion-suzuki-vitara-129-14t-gle-mild-hybrid.htm?id=Sq1gOQ_gpnHp",
-"web_id": "coches_com",
-"modelo_id": "suzuki_scross_vitara",
-"titulo": "SUZUKI Vitara 1.4T GLE Mild Hybrid 129 en Madrid",
-"marca": "Suzuki",
-"modelo": "Vitara",
-"version": "",
-"anio": 2024,
-"km": 55134,
-"precio": 19490.0,
-"combustible": "hibrido_no_enchufable",
-"cambio": null,
-"etiqueta": null,
-"foto_url": "https://images.coches.com/_ccom_/1fc8c212-2fc8-4fd6-8179-22867f8828a1/23ec1302-6233-4ef9-ae0c-00f2fa359c47.jpg",
-"vendedor_tipo": null,
-"garantia_meses": null,
-"ubicacion": "Madrid",
-"puntuacion": 3.46,
-"pros": [
-"kilometraje muy bajo para el modelo",
-"año 2024, dentro del rango preferente (2022+)"
-],
-"contras": [
-"sin garantía especificada en el anuncio"
-],
-"explicacion": "Puntuación 3.5/5. A favor: Kilometraje muy bajo para el modelo; Año 2024, dentro del rango preferente (2022+). En contra: Sin garantía especificada en el anuncio.",
-"financiacion": {
-"oferta_vendedor": {
-"cuota_mensual": null,
-"meses": 72,
-"nota": "No especificada en el anuncio"
-},
-"mercado_medio": {
-"cuota_mensual": 277.2,
-"entrada": 3898.0,
-"meses": 72,
-"tae": 0.085,
-"nota": "Supuesto: TAE 8.5%, entrada 20%"
-},
-"prestamo_familiar": {
-"cuota_mensual": 296.12,
-"entrada": 0,
-"meses": 72,
-"interes_anual": 0.03,
-"capital_pendiente_al_final": 0,
-"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
-}
-},
-"nuevo_hoy": false,
-"bajada_precio": true,
-"precio_anterior": 19690.0,
-"primer_visto": "2026-11-07T11:48:33.558636+00:00"
-},
-{
 "url": "https://www.coches.com/coches-segunda-mano/ocasion-suzuki-s-cross-129-14l-mild-hybrid-s2.htm?id=b11AQkn7xyWl",
 "web_id": "coches_com",
 "modelo_id": "suzuki_scross_vitara",
@@ -1839,7 +1839,7 @@
 "vendedor_tipo": null,
 "garantia_meses": null,
 "ubicacion": "Madrid",
-"puntuacion": 3.45,
+"puntuacion": 3.44,
 "pros": [
 "kilometraje muy bajo para el modelo",
 "año 2023, dentro del rango preferente (2022+)"
@@ -1847,7 +1847,7 @@
 "contras": [
 "sin garantía especificada en el anuncio"
 ],
-"explicacion": "Puntuación 3.5/5. A favor: Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2022+). En contra: Sin garantía especificada en el anuncio.",
+"explicacion": "Puntuación 3.4/5. A favor: Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2022+). En contra: Sin garantía especificada en el anuncio.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": null,
@@ -1931,60 +1931,6 @@
 "primer_visto": "2026-11-10T15:12:11.321467+00:00"
 },
 {
-"url": "https://www.coches.com/coches-segunda-mano/ocasion-suzuki-vitara-129-14t-glx-mild-hybrid.htm?id=g7-12l5jzr1q",
-"web_id": "coches_com",
-"modelo_id": "suzuki_scross_vitara",
-"titulo": "SUZUKI Vitara 1.4T GLX Mild Hybrid 129 en Madrid",
-"marca": "Suzuki",
-"modelo": "Vitara",
-"version": "",
-"anio": 2023,
-"km": 41722,
-"precio": 20450.0,
-"combustible": "hibrido_no_enchufable",
-"cambio": null,
-"etiqueta": null,
-"foto_url": "https://images.coches.com/_ccom_/9211932b-c390-4999-a464-1f1505aae2e7/f715c6db-e59d-45cc-b7cb-ef166aa1019e.jpg",
-"vendedor_tipo": null,
-"garantia_meses": null,
-"ubicacion": "Madrid",
-"puntuacion": 3.41,
-"pros": [
-"kilometraje muy bajo para el modelo",
-"año 2023, dentro del rango preferente (2022+)"
-],
-"contras": [
-"sin garantía especificada en el anuncio"
-],
-"explicacion": "Puntuación 3.4/5. A favor: Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2022+). En contra: Sin garantía especificada en el anuncio.",
-"financiacion": {
-"oferta_vendedor": {
-"cuota_mensual": null,
-"meses": 72,
-"nota": "No especificada en el anuncio"
-},
-"mercado_medio": {
-"cuota_mensual": 290.85,
-"entrada": 4090.0,
-"meses": 72,
-"tae": 0.085,
-"nota": "Supuesto: TAE 8.5%, entrada 20%"
-},
-"prestamo_familiar": {
-"cuota_mensual": 310.71,
-"entrada": 0,
-"meses": 72,
-"interes_anual": 0.03,
-"capital_pendiente_al_final": 0,
-"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
-}
-},
-"nuevo_hoy": false,
-"bajada_precio": false,
-"precio_anterior": null,
-"primer_visto": "2026-11-18T15:56:28.829802+00:00"
-},
-{
 "url": "https://www.ftomeocasion.com/coches-de-ocasion/skoda/kamiq/3537897",
 "web_id": "ftomeocasion",
 "modelo_id": "skoda_kamiq",
@@ -2039,6 +1985,60 @@
 "bajada_precio": true,
 "precio_anterior": 18850.0,
 "primer_visto": "2026-11-07T11:49:38.246218+00:00"
+},
+{
+"url": "https://www.coches.com/coches-segunda-mano/ocasion-suzuki-vitara-129-14t-glx-mild-hybrid.htm?id=g7-12l5jzr1q",
+"web_id": "coches_com",
+"modelo_id": "suzuki_scross_vitara",
+"titulo": "SUZUKI Vitara 1.4T GLX Mild Hybrid 129 en Madrid",
+"marca": "Suzuki",
+"modelo": "Vitara",
+"version": "",
+"anio": 2023,
+"km": 41722,
+"precio": 20450.0,
+"combustible": "hibrido_no_enchufable",
+"cambio": null,
+"etiqueta": null,
+"foto_url": "https://images.coches.com/_ccom_/9211932b-c390-4999-a464-1f1505aae2e7/f715c6db-e59d-45cc-b7cb-ef166aa1019e.jpg",
+"vendedor_tipo": null,
+"garantia_meses": null,
+"ubicacion": "Madrid",
+"puntuacion": 3.4,
+"pros": [
+"kilometraje muy bajo para el modelo",
+"año 2023, dentro del rango preferente (2022+)"
+],
+"contras": [
+"sin garantía especificada en el anuncio"
+],
+"explicacion": "Puntuación 3.4/5. A favor: Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2022+). En contra: Sin garantía especificada en el anuncio.",
+"financiacion": {
+"oferta_vendedor": {
+"cuota_mensual": null,
+"meses": 72,
+"nota": "No especificada en el anuncio"
+},
+"mercado_medio": {
+"cuota_mensual": 290.85,
+"entrada": 4090.0,
+"meses": 72,
+"tae": 0.085,
+"nota": "Supuesto: TAE 8.5%, entrada 20%"
+},
+"prestamo_familiar": {
+"cuota_mensual": 310.71,
+"entrada": 0,
+"meses": 72,
+"interes_anual": 0.03,
+"capital_pendiente_al_final": 0,
+"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
+}
+},
+"nuevo_hoy": false,
+"bajada_precio": false,
+"precio_anterior": null,
+"primer_visto": "2026-11-18T15:56:28.829802+00:00"
 },
 {
 "url": "https://www.coches.com/coches-segunda-mano/ocasion-skoda-kamiq-95-10-tsi-ambition-70kw.htm?id=4V86FtMgAIqE",
@@ -2198,7 +2198,7 @@
 "nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
 }
 },
-"nuevo_hoy": true,
+"nuevo_hoy": false,
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-12-15T02:33:17.490403+00:00"
@@ -2229,9 +2229,9 @@
 "vendedor profesional"
 ],
 "contras": [
-"precio un 34% por encima de la mediana del mercado (16.994 €)"
+"precio un 34% por encima de la mediana del mercado (16.990 €)"
 ],
-"explicacion": "Puntuación 3.4/5. A favor: Kilometraje muy bajo para el modelo; Año 2024, dentro del rango preferente (2021+); Garantía de 12 meses; Vendedor profesional. En contra: Precio un 34% por encima de la mediana del mercado (16.994 €).",
+"explicacion": "Puntuación 3.4/5. A favor: Kilometraje muy bajo para el modelo; Año 2024, dentro del rango preferente (2021+); Garantía de 12 meses; Vendedor profesional. En contra: Precio un 34% por encima de la mediana del mercado (16.990 €).",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 324.24,
@@ -2258,61 +2258,6 @@
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-11-07T11:49:38.272716+00:00"
-},
-{
-"url": "https://www.ocasionplus.com/coches-segunda-mano/skoda-kamiq-10-tsi-selection-dsg-con-45285km-2024-cwr14qag",
-"web_id": "ocasionplus",
-"modelo_id": "skoda_kamiq",
-"titulo": "Skoda Kamiq 1.0 TSI Selection DSG (115 CV)",
-"marca": "Skoda",
-"modelo": "Kamiq",
-"version": "1.0 TSI Selection DSG (115 CV)",
-"anio": 2024,
-"km": 45285,
-"precio": 18850.0,
-"combustible": "gasolina",
-"cambio": "automatico",
-"etiqueta": "C",
-"foto_url": "https://img.ocasionplus.com/-DmlIspZ4EOqC28m4tqdNVPoeiC-sIcyiXwRAzJ9niU/mobilex2ao_auto/aHR0cHM6Ly9mb3Rvcy5lc3RhdGljb3NtZi5jb20vZm90b3NfYW51bmNpb3MvMDAvMjIvMDgvODUvNTIvOC94MDEuanBnPzE1MzgxMTQzMTI4",
-"vendedor_tipo": "profesional",
-"garantia_meses": null,
-"ubicacion": "Madrid - Fuenlabrada",
-"puntuacion": 3.39,
-"pros": [
-"kilometraje muy bajo para el modelo",
-"año 2024, dentro del rango preferente (2021+)",
-"vendedor profesional"
-],
-"contras": [
-"sin garantía especificada en el anuncio"
-],
-"explicacion": "Puntuación 3.4/5. A favor: Kilometraje muy bajo para el modelo; Año 2024, dentro del rango preferente (2021+); Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
-"financiacion": {
-"oferta_vendedor": {
-"cuota_mensual": 144.0,
-"meses": 72,
-"nota": "Tal como la indica el anuncio"
-},
-"mercado_medio": {
-"cuota_mensual": 268.1,
-"entrada": 3770.0,
-"meses": 72,
-"tae": 0.085,
-"nota": "Supuesto: TAE 8.5%, entrada 20%"
-},
-"prestamo_familiar": {
-"cuota_mensual": 286.4,
-"entrada": 0,
-"meses": 72,
-"interes_anual": 0.03,
-"capital_pendiente_al_final": 0,
-"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
-}
-},
-"nuevo_hoy": false,
-"bajada_precio": false,
-"precio_anterior": null,
-"primer_visto": "2026-12-11T23:53:29.775670+00:00"
 },
 {
 "url": "https://www.coches.com/coches-segunda-mano/ocasion-suzuki-vitara-129-14t-mild-hybrid-s1.htm?id=3iWMZFPhzW1f",
@@ -2386,7 +2331,7 @@
 "vendedor_tipo": null,
 "garantia_meses": null,
 "ubicacion": "Madrid",
-"puntuacion": 3.38,
+"puntuacion": 3.37,
 "pros": [
 "kilometraje muy bajo para el modelo",
 "año 2025, dentro del rango preferente (2022+)"
@@ -2423,47 +2368,48 @@
 "primer_visto": "2026-11-07T11:48:33.544653+00:00"
 },
 {
-"url": "https://www.coches.com/coches-segunda-mano/ocasion-suzuki-vitara-129-14t-mild-hybrid-s1.htm?id=6Oc17-i3u7fy",
-"web_id": "coches_com",
-"modelo_id": "suzuki_scross_vitara",
-"titulo": "SUZUKI Vitara 1.4T Mild Hybrid S1 129 en Madrid",
-"marca": "Suzuki",
-"modelo": "Vitara",
-"version": "",
-"anio": 2025,
-"km": 29887,
-"precio": 21490.0,
-"combustible": "hibrido_no_enchufable",
-"cambio": null,
+"url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-kamiq-kamiq-1-5-tsi-style-dsg-150-suv-y-4x4-automatico-2023-146754",
+"web_id": "clicars",
+"modelo_id": "skoda_kamiq",
+"titulo": "Skoda Kamiq 1.5 TSI Style DSG",
+"marca": "Skoda",
+"modelo": "Kamiq",
+"version": "1.5 TSI Style DSG",
+"anio": 2023,
+"km": 22045,
+"precio": 19290.0,
+"combustible": "gasolina",
+"cambio": "automatico",
 "etiqueta": null,
-"foto_url": "https://images.coches.com/_ccom_/61615ab1-ef6e-4a10-b07b-79b04ee8b48c/5ddaac82-edbc-4dd5-b165-c7229caaf1a6.jpg",
-"vendedor_tipo": null,
+"foto_url": null,
+"vendedor_tipo": "profesional",
 "garantia_meses": null,
-"ubicacion": "Madrid",
-"puntuacion": 3.35,
+"ubicacion": null,
+"puntuacion": 3.36,
 "pros": [
 "kilometraje muy bajo para el modelo",
-"año 2025, dentro del rango preferente (2022+)"
+"año 2023, dentro del rango preferente (2021+)",
+"vendedor profesional"
 ],
 "contras": [
 "sin garantía especificada en el anuncio"
 ],
-"explicacion": "Puntuación 3.4/5. A favor: Kilometraje muy bajo para el modelo; Año 2025, dentro del rango preferente (2022+). En contra: Sin garantía especificada en el anuncio.",
+"explicacion": "Puntuación 3.4/5. A favor: Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2021+); Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
 "financiacion": {
 "oferta_vendedor": {
-"cuota_mensual": null,
+"cuota_mensual": 307.0,
 "meses": 72,
-"nota": "No especificada en el anuncio"
+"nota": "Tal como la indica el anuncio"
 },
 "mercado_medio": {
-"cuota_mensual": 305.65,
-"entrada": 4298.0,
+"cuota_mensual": 274.36,
+"entrada": 3858.0,
 "meses": 72,
 "tae": 0.085,
 "nota": "Supuesto: TAE 8.5%, entrada 20%"
 },
 "prestamo_familiar": {
-"cuota_mensual": 326.51,
+"cuota_mensual": 293.09,
 "entrada": 0,
 "meses": 72,
 "interes_anual": 0.03,
@@ -2473,63 +2419,8 @@
 },
 "nuevo_hoy": false,
 "bajada_precio": true,
-"precio_anterior": 21890.0,
-"primer_visto": "2026-11-07T11:48:33.581353+00:00"
-},
-{
-"url": "https://www.ocasionplus.com/coches-segunda-mano/skoda-kodiaq-15-tsi-125-aniversario-4x2-con-99744km-2020-b2h3zqaq",
-"web_id": "ocasionplus",
-"modelo_id": "skoda_kodiaq",
-"titulo": "Skoda Kodiaq 1.5 TSI 125 Aniversario 4x2 (150 CV)",
-"marca": "Skoda",
-"modelo": "Kodiaq",
-"version": "1.5 TSI 125 Aniversario 4x2 (150 CV)",
-"anio": 2020,
-"km": 99744,
-"precio": 20490.0,
-"combustible": "gasolina",
-"cambio": "manual",
-"etiqueta": "C",
-"foto_url": "https://img.ocasionplus.com/o3xaQN50YjOurbZJAB1W8elToFfzD700GM78W18-XcQ/mobilex2ao_auto/aHR0cHM6Ly9mb3Rvcy5lc3RhdGljb3NtZi5jb20vZm90b3NfYW51bmNpb3MvMDAvMjAvNzUvNTUvNTcvNS94MDEuanBnPzE1MzA5NDQ4ODg0",
-"vendedor_tipo": "profesional",
-"garantia_meses": null,
-"ubicacion": "Madrid - Villalba Juan Carlos I",
-"puntuacion": 3.35,
-"pros": [
-"año 2020, dentro del rango preferente (2020+)",
-"cambio manual, el recomendado para este modelo",
-"vendedor profesional"
-],
-"contras": [
-"sin garantía especificada en el anuncio"
-],
-"explicacion": "Puntuación 3.4/5. A favor: Año 2020, dentro del rango preferente (2020+); Cambio manual, el recomendado para este modelo; Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
-"financiacion": {
-"oferta_vendedor": {
-"cuota_mensual": 325.0,
-"meses": 72,
-"nota": "Tal como la indica el anuncio"
-},
-"mercado_medio": {
-"cuota_mensual": 291.42,
-"entrada": 4098.0,
-"meses": 72,
-"tae": 0.085,
-"nota": "Supuesto: TAE 8.5%, entrada 20%"
-},
-"prestamo_familiar": {
-"cuota_mensual": 311.32,
-"entrada": 0,
-"meses": 72,
-"interes_anual": 0.03,
-"capital_pendiente_al_final": 0,
-"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
-}
-},
-"nuevo_hoy": false,
-"bajada_precio": false,
-"precio_anterior": null,
-"primer_visto": "2026-11-09T21:00:55.768724+00:00"
+"precio_anterior": 21990.0,
+"primer_visto": "2026-11-07T11:49:38.364039+00:00"
 },
 {
 "url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-kamiq-kamiq-1-0-tsi-ambition-81kw-110-suv-y-4x4-manual-2021-149047",
@@ -2551,7 +2442,7 @@
 "ubicacion": null,
 "puntuacion": 3.35,
 "pros": [
-"precio un 19% por debajo de la mediana del mercado (16.994 €)",
+"precio un 19% por debajo de la mediana del mercado (16.990 €)",
 "año 2021, dentro del rango preferente (2021+)",
 "cambio manual, el recomendado para este modelo",
 "vendedor profesional"
@@ -2560,7 +2451,7 @@
 "kilometraje dentro del rango recomendado",
 "sin garantía especificada en el anuncio"
 ],
-"explicacion": "Puntuación 3.4/5. A favor: Precio un 19% por debajo de la mediana del mercado (16.994 €); Año 2021, dentro del rango preferente (2021+); Cambio manual, el recomendado para este modelo; Vendedor profesional. En contra: Kilometraje dentro del rango recomendado; Sin garantía especificada en el anuncio.",
+"explicacion": "Puntuación 3.4/5. A favor: Precio un 19% por debajo de la mediana del mercado (16.990 €); Año 2021, dentro del rango preferente (2021+); Cambio manual, el recomendado para este modelo; Vendedor profesional. En contra: Kilometraje dentro del rango recomendado; Sin garantía especificada en el anuncio.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 207.0,
@@ -2589,6 +2480,60 @@
 "primer_visto": "2026-12-10T23:26:21.875487+00:00"
 },
 {
+"url": "https://www.coches.com/coches-segunda-mano/ocasion-suzuki-vitara-129-14t-mild-hybrid-s1.htm?id=6Oc17-i3u7fy",
+"web_id": "coches_com",
+"modelo_id": "suzuki_scross_vitara",
+"titulo": "SUZUKI Vitara 1.4T Mild Hybrid S1 129 en Madrid",
+"marca": "Suzuki",
+"modelo": "Vitara",
+"version": "",
+"anio": 2025,
+"km": 29887,
+"precio": 21490.0,
+"combustible": "hibrido_no_enchufable",
+"cambio": null,
+"etiqueta": null,
+"foto_url": "https://images.coches.com/_ccom_/61615ab1-ef6e-4a10-b07b-79b04ee8b48c/5ddaac82-edbc-4dd5-b165-c7229caaf1a6.jpg",
+"vendedor_tipo": null,
+"garantia_meses": null,
+"ubicacion": "Madrid",
+"puntuacion": 3.34,
+"pros": [
+"kilometraje muy bajo para el modelo",
+"año 2025, dentro del rango preferente (2022+)"
+],
+"contras": [
+"sin garantía especificada en el anuncio"
+],
+"explicacion": "Puntuación 3.3/5. A favor: Kilometraje muy bajo para el modelo; Año 2025, dentro del rango preferente (2022+). En contra: Sin garantía especificada en el anuncio.",
+"financiacion": {
+"oferta_vendedor": {
+"cuota_mensual": null,
+"meses": 72,
+"nota": "No especificada en el anuncio"
+},
+"mercado_medio": {
+"cuota_mensual": 305.65,
+"entrada": 4298.0,
+"meses": 72,
+"tae": 0.085,
+"nota": "Supuesto: TAE 8.5%, entrada 20%"
+},
+"prestamo_familiar": {
+"cuota_mensual": 326.51,
+"entrada": 0,
+"meses": 72,
+"interes_anual": 0.03,
+"capital_pendiente_al_final": 0,
+"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
+}
+},
+"nuevo_hoy": false,
+"bajada_precio": true,
+"precio_anterior": 21890.0,
+"primer_visto": "2026-11-07T11:48:33.581353+00:00"
+},
+{
 "url": "https://www.coches.com/coches-segunda-mano/ocasion-suzuki-vitara-129-14t-glx-mild-hybrid.htm?id=dAaBFIsni8BP",
 "web_id": "coches_com",
 "modelo_id": "suzuki_scross_vitara",
@@ -2606,7 +2551,7 @@
 "vendedor_tipo": null,
 "garantia_meses": null,
 "ubicacion": "Madrid",
-"puntuacion": 3.34,
+"puntuacion": 3.33,
 "pros": [
 "kilometraje muy bajo para el modelo",
 "año 2024, dentro del rango preferente (2022+)"
@@ -2637,7 +2582,7 @@
 "nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
 }
 },
-"nuevo_hoy": true,
+"nuevo_hoy": false,
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-12-15T02:32:41.885391+00:00"
@@ -2698,61 +2643,6 @@
 "primer_visto": "2026-11-07T11:49:38.359532+00:00"
 },
 {
-"url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-kamiq-kamiq-1-5-tsi-style-dsg-150-suv-y-4x4-automatico-2023-146754",
-"web_id": "clicars",
-"modelo_id": "skoda_kamiq",
-"titulo": "Skoda Kamiq 1.5 TSI Style DSG",
-"marca": "Skoda",
-"modelo": "Kamiq",
-"version": "1.5 TSI Style DSG",
-"anio": 2023,
-"km": 22045,
-"precio": 19790.0,
-"combustible": "gasolina",
-"cambio": "automatico",
-"etiqueta": null,
-"foto_url": null,
-"vendedor_tipo": "profesional",
-"garantia_meses": null,
-"ubicacion": null,
-"puntuacion": 3.32,
-"pros": [
-"kilometraje muy bajo para el modelo",
-"año 2023, dentro del rango preferente (2021+)",
-"vendedor profesional"
-],
-"contras": [
-"sin garantía especificada en el anuncio"
-],
-"explicacion": "Puntuación 3.3/5. A favor: Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2021+); Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
-"financiacion": {
-"oferta_vendedor": {
-"cuota_mensual": 307.0,
-"meses": 72,
-"nota": "Tal como la indica el anuncio"
-},
-"mercado_medio": {
-"cuota_mensual": 281.47,
-"entrada": 3958.0,
-"meses": 72,
-"tae": 0.085,
-"nota": "Supuesto: TAE 8.5%, entrada 20%"
-},
-"prestamo_familiar": {
-"cuota_mensual": 300.68,
-"entrada": 0,
-"meses": 72,
-"interes_anual": 0.03,
-"capital_pendiente_al_final": 0,
-"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
-}
-},
-"nuevo_hoy": false,
-"bajada_precio": true,
-"precio_anterior": 21990.0,
-"primer_visto": "2026-11-07T11:49:38.364039+00:00"
-},
-{
 "url": "https://www.coches.com/coches-segunda-mano/ocasion-mercedes-clase-gla-150-gla-200d-8g-dct.htm?id=gFbuutMS1SzB",
 "web_id": "coches_com",
 "modelo_id": "mercedes_gla_h247_alternativas",
@@ -2807,6 +2697,61 @@
 "primer_visto": "2026-11-10T11:34:38.810829+00:00"
 },
 {
+"url": "https://www.ocasionplus.com/coches-segunda-mano/skoda-kodiaq-15-tsi-125-aniversario-4x2-con-99744km-2020-b2h3zqaq",
+"web_id": "ocasionplus",
+"modelo_id": "skoda_kodiaq",
+"titulo": "Skoda Kodiaq 1.5 TSI 125 Aniversario 4x2 (150 CV)",
+"marca": "Skoda",
+"modelo": "Kodiaq",
+"version": "1.5 TSI 125 Aniversario 4x2 (150 CV)",
+"anio": 2020,
+"km": 99744,
+"precio": 20490.0,
+"combustible": "gasolina",
+"cambio": "manual",
+"etiqueta": "C",
+"foto_url": "https://img.ocasionplus.com/o3xaQN50YjOurbZJAB1W8elToFfzD700GM78W18-XcQ/mobilex2ao_auto/aHR0cHM6Ly9mb3Rvcy5lc3RhdGljb3NtZi5jb20vZm90b3NfYW51bmNpb3MvMDAvMjAvNzUvNTUvNTcvNS94MDEuanBnPzE1MzA5NDQ4ODg0",
+"vendedor_tipo": "profesional",
+"garantia_meses": null,
+"ubicacion": "Madrid - Villalba Juan Carlos I",
+"puntuacion": 3.31,
+"pros": [
+"año 2020, dentro del rango preferente (2020+)",
+"cambio manual, el recomendado para este modelo",
+"vendedor profesional"
+],
+"contras": [
+"sin garantía especificada en el anuncio"
+],
+"explicacion": "Puntuación 3.3/5. A favor: Año 2020, dentro del rango preferente (2020+); Cambio manual, el recomendado para este modelo; Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
+"financiacion": {
+"oferta_vendedor": {
+"cuota_mensual": 325.0,
+"meses": 72,
+"nota": "Tal como la indica el anuncio"
+},
+"mercado_medio": {
+"cuota_mensual": 291.42,
+"entrada": 4098.0,
+"meses": 72,
+"tae": 0.085,
+"nota": "Supuesto: TAE 8.5%, entrada 20%"
+},
+"prestamo_familiar": {
+"cuota_mensual": 311.32,
+"entrada": 0,
+"meses": 72,
+"interes_anual": 0.03,
+"capital_pendiente_al_final": 0,
+"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
+}
+},
+"nuevo_hoy": false,
+"bajada_precio": false,
+"precio_anterior": null,
+"primer_visto": "2026-11-09T21:00:55.768724+00:00"
+},
+{
 "url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-kamiq-kamiq-1-0-tsi-ambition-81kw-dsg-110-suv-y-4x4-automatico-2021-145348",
 "web_id": "clicars",
 "modelo_id": "skoda_kamiq",
@@ -2826,14 +2771,14 @@
 "ubicacion": null,
 "puntuacion": 3.3,
 "pros": [
-"precio un 15% por debajo de la mediana del mercado (16.994 €)",
+"precio un 15% por debajo de la mediana del mercado (16.990 €)",
 "año 2021, dentro del rango preferente (2021+)",
 "vendedor profesional"
 ],
 "contras": [
 "sin garantía especificada en el anuncio"
 ],
-"explicacion": "Puntuación 3.3/5. A favor: Precio un 15% por debajo de la mediana del mercado (16.994 €); Año 2021, dentro del rango preferente (2021+); Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
+"explicacion": "Puntuación 3.3/5. A favor: Precio un 15% por debajo de la mediana del mercado (16.990 €); Año 2021, dentro del rango preferente (2021+); Vendedor profesional. En contra: Sin garantía especificada en el anuncio.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 246.0,
@@ -2969,6 +2914,60 @@
 "primer_visto": "2026-11-07T11:49:38.263822+00:00"
 },
 {
+"url": "https://www.coches.com/coches-segunda-mano/ocasion-skoda-kamiq-150-15-tsi-style-dsg.htm?id=lNrRibSFyBV9",
+"web_id": "coches_com",
+"modelo_id": "skoda_kamiq",
+"titulo": "SKODA Kamiq 1.5 TSI Style DSG 150 en Madrid",
+"marca": "Skoda",
+"modelo": "Kamiq",
+"version": "",
+"anio": 2023,
+"km": 22045,
+"precio": 19290.0,
+"combustible": "gasolina",
+"cambio": null,
+"etiqueta": null,
+"foto_url": "https://images.coches.com/_ccom_/6d07398b-5cc6-49aa-a2e4-64a6c86d3576/5e15bf1d-f443-438d-bd22-00d6298f1085.jpg",
+"vendedor_tipo": null,
+"garantia_meses": null,
+"ubicacion": "Madrid",
+"puntuacion": 3.24,
+"pros": [
+"kilometraje muy bajo para el modelo",
+"año 2023, dentro del rango preferente (2021+)"
+],
+"contras": [
+"sin garantía especificada en el anuncio"
+],
+"explicacion": "Puntuación 3.2/5. A favor: Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2021+). En contra: Sin garantía especificada en el anuncio.",
+"financiacion": {
+"oferta_vendedor": {
+"cuota_mensual": 19990.0,
+"meses": 72,
+"nota": "Tal como la indica el anuncio"
+},
+"mercado_medio": {
+"cuota_mensual": 274.36,
+"entrada": 3858.0,
+"meses": 72,
+"tae": 0.085,
+"nota": "Supuesto: TAE 8.5%, entrada 20%"
+},
+"prestamo_familiar": {
+"cuota_mensual": 293.09,
+"entrada": 0,
+"meses": 72,
+"interes_anual": 0.03,
+"capital_pendiente_al_final": 0,
+"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
+}
+},
+"nuevo_hoy": false,
+"bajada_precio": true,
+"precio_anterior": 20990.0,
+"primer_visto": "2026-11-24T18:11:53.184056+00:00"
+},
+{
 "url": "https://www.ocasionplus.com/coches-segunda-mano/skoda-kamiq-10-tsi-selection-dsg-con-76134km-2024-cwr12qag",
 "web_id": "ocasionplus",
 "modelo_id": "skoda_kamiq",
@@ -3018,7 +3017,7 @@
 "nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
 }
 },
-"nuevo_hoy": true,
+"nuevo_hoy": false,
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-12-15T02:33:17.491319+00:00"
@@ -3080,60 +3079,6 @@
 "primer_visto": "2026-12-09T21:36:45.612351+00:00"
 },
 {
-"url": "https://www.coches.com/coches-segunda-mano/ocasion-skoda-kamiq-150-15-tsi-style-dsg.htm?id=lNrRibSFyBV9",
-"web_id": "coches_com",
-"modelo_id": "skoda_kamiq",
-"titulo": "SKODA Kamiq 1.5 TSI Style DSG 150 en Madrid",
-"marca": "Skoda",
-"modelo": "Kamiq",
-"version": "",
-"anio": 2023,
-"km": 22045,
-"precio": 19790.0,
-"combustible": "gasolina",
-"cambio": null,
-"etiqueta": null,
-"foto_url": "https://images.coches.com/_ccom_/6d07398b-5cc6-49aa-a2e4-64a6c86d3576/5e15bf1d-f443-438d-bd22-00d6298f1085.jpg",
-"vendedor_tipo": null,
-"garantia_meses": null,
-"ubicacion": "Madrid",
-"puntuacion": 3.2,
-"pros": [
-"kilometraje muy bajo para el modelo",
-"año 2023, dentro del rango preferente (2021+)"
-],
-"contras": [
-"sin garantía especificada en el anuncio"
-],
-"explicacion": "Puntuación 3.2/5. A favor: Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2021+). En contra: Sin garantía especificada en el anuncio.",
-"financiacion": {
-"oferta_vendedor": {
-"cuota_mensual": 19990.0,
-"meses": 72,
-"nota": "Tal como la indica el anuncio"
-},
-"mercado_medio": {
-"cuota_mensual": 281.47,
-"entrada": 3958.0,
-"meses": 72,
-"tae": 0.085,
-"nota": "Supuesto: TAE 8.5%, entrada 20%"
-},
-"prestamo_familiar": {
-"cuota_mensual": 300.68,
-"entrada": 0,
-"meses": 72,
-"interes_anual": 0.03,
-"capital_pendiente_al_final": 0,
-"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
-}
-},
-"nuevo_hoy": false,
-"bajada_precio": true,
-"precio_anterior": 20990.0,
-"primer_visto": "2026-11-24T18:11:53.184056+00:00"
-},
-{
 "url": "https://www.coches.com/coches-segunda-mano/ocasion-skoda-kamiq-110-10-tsi-ambition-81kw-dsg.htm?id=DgOe-t98qTGq",
 "web_id": "coches_com",
 "modelo_id": "skoda_kamiq",
@@ -3153,13 +3098,13 @@
 "ubicacion": "Madrid",
 "puntuacion": 3.18,
 "pros": [
-"precio un 15% por debajo de la mediana del mercado (16.994 €)",
+"precio un 15% por debajo de la mediana del mercado (16.990 €)",
 "año 2021, dentro del rango preferente (2021+)"
 ],
 "contras": [
 "sin garantía especificada en el anuncio"
 ],
-"explicacion": "Puntuación 3.2/5. A favor: Precio un 15% por debajo de la mediana del mercado (16.994 €); Año 2021, dentro del rango preferente (2021+). En contra: Sin garantía especificada en el anuncio.",
+"explicacion": "Puntuación 3.2/5. A favor: Precio un 15% por debajo de la mediana del mercado (16.990 €); Año 2021, dentro del rango preferente (2021+). En contra: Sin garantía especificada en el anuncio.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 14090.0,
@@ -3188,49 +3133,48 @@
 "primer_visto": "2026-11-24T18:11:53.182355+00:00"
 },
 {
-"url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-kamiq-kamiq-1-0-tsi-ambition-81kw-dsg-110-suv-y-4x4-automatico-2022-145649",
-"web_id": "clicars",
+"url": "https://www.coches.com/coches-segunda-mano/ocasion-skoda-kamiq-150-15-tsi-style.htm?id=Gbt-ETbL6r44",
+"web_id": "coches_com",
 "modelo_id": "skoda_kamiq",
-"titulo": "Skoda Kamiq 1.0 TSI Ambition DSG",
+"titulo": "SKODA Kamiq 1.5 TSI Style 150 en Madrid",
 "marca": "Skoda",
 "modelo": "Kamiq",
-"version": "1.0 TSI Ambition DSG",
-"anio": 2022,
-"km": 116088,
-"precio": 14490.0,
+"version": "",
+"anio": 2023,
+"km": 26985,
+"precio": 20990.0,
 "combustible": "gasolina",
-"cambio": "automatico",
+"cambio": null,
 "etiqueta": null,
-"foto_url": null,
-"vendedor_tipo": "profesional",
+"foto_url": "https://images.coches.com/_ccom_/9c75edc6-ff2b-4196-a741-324f26939b05/abf18661-758c-4519-95fd-31e23d89deaa.jpg",
+"vendedor_tipo": null,
 "garantia_meses": null,
-"ubicacion": null,
-"puntuacion": 3.1,
+"ubicacion": "Madrid",
+"puntuacion": 3.12,
 "pros": [
-"precio un 15% por debajo de la mediana del mercado (16.994 €)",
-"año 2022, dentro del rango preferente (2021+)",
-"vendedor profesional"
+"kilometraje muy bajo para el modelo",
+"año 2023, dentro del rango preferente (2021+)"
 ],
 "contras": [
-"kilometraje dentro del rango recomendado",
+"precio un 24% por encima de la mediana del mercado (16.990 €)",
 "sin garantía especificada en el anuncio"
 ],
-"explicacion": "Puntuación 3.1/5. A favor: Precio un 15% por debajo de la mediana del mercado (16.994 €); Año 2022, dentro del rango preferente (2021+); Vendedor profesional. En contra: Kilometraje dentro del rango recomendado; Sin garantía especificada en el anuncio.",
+"explicacion": "Puntuación 3.1/5. A favor: Kilometraje muy bajo para el modelo; Año 2023, dentro del rango preferente (2021+). En contra: Precio un 24% por encima de la mediana del mercado (16.990 €); Sin garantía especificada en el anuncio.",
 "financiacion": {
 "oferta_vendedor": {
-"cuota_mensual": 205.0,
+"cuota_mensual": 19082.0,
 "meses": 72,
 "nota": "Tal como la indica el anuncio"
 },
 "mercado_medio": {
-"cuota_mensual": 206.09,
-"entrada": 2898.0,
+"cuota_mensual": 298.53,
+"entrada": 4198.0,
 "meses": 72,
 "tae": 0.085,
 "nota": "Supuesto: TAE 8.5%, entrada 20%"
 },
 "prestamo_familiar": {
-"cuota_mensual": 220.16,
+"cuota_mensual": 318.92,
 "entrada": 0,
 "meses": 72,
 "interes_anual": 0.03,
@@ -3238,10 +3182,10 @@
 "nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
 }
 },
-"nuevo_hoy": false,
+"nuevo_hoy": true,
 "bajada_precio": false,
 "precio_anterior": null,
-"primer_visto": "2026-12-04T15:17:44.906007+00:00"
+"primer_visto": "2026-12-16T02:36:29.199853+00:00"
 },
 {
 "url": "https://www.clicars.com/coches-segunda-mano-ocasion/comprar-skoda-kamiq-kamiq-1-5-tsi-montecarlo-dsg-150-suv-y-4x4-automatico-2023-145150",
@@ -3398,7 +3342,7 @@
 "nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
 }
 },
-"nuevo_hoy": true,
+"nuevo_hoy": false,
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-12-15T02:32:54.174533+00:00"
@@ -3423,14 +3367,14 @@
 "ubicacion": "Madrid",
 "puntuacion": 3.03,
 "pros": [
-"precio un 19% por debajo de la mediana del mercado (16.994 €)",
+"precio un 19% por debajo de la mediana del mercado (16.990 €)",
 "año 2021, dentro del rango preferente (2021+)"
 ],
 "contras": [
 "kilometraje dentro del rango recomendado",
 "sin garantía especificada en el anuncio"
 ],
-"explicacion": "Puntuación 3.0/5. A favor: Precio un 19% por debajo de la mediana del mercado (16.994 €); Año 2021, dentro del rango preferente (2021+). En contra: Kilometraje dentro del rango recomendado; Sin garantía especificada en el anuncio.",
+"explicacion": "Puntuación 3.0/5. A favor: Precio un 19% por debajo de la mediana del mercado (16.990 €); Año 2021, dentro del rango preferente (2021+). En contra: Kilometraje dentro del rango recomendado; Sin garantía especificada en el anuncio.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 12490.0,
@@ -3453,7 +3397,7 @@
 "nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
 }
 },
-"nuevo_hoy": true,
+"nuevo_hoy": false,
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-12-15T02:33:17.476962+00:00"
@@ -3559,7 +3503,7 @@
 "nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
 }
 },
-"nuevo_hoy": true,
+"nuevo_hoy": false,
 "bajada_precio": false,
 "precio_anterior": null,
 "primer_visto": "2026-12-15T02:33:17.479201+00:00"
@@ -3618,6 +3562,60 @@
 "primer_visto": "2026-12-02T03:25:55.038045+00:00"
 },
 {
+"url": "https://www.coches.com/coches-segunda-mano/ocasion-skoda-kamiq-110-10-tsi-ambition-81kw.htm?id=8bY7bLp4wx49",
+"web_id": "coches_com",
+"modelo_id": "skoda_kamiq",
+"titulo": "SKODA Kamiq 1.0 TSI Ambition 81kW 110 en Madrid",
+"marca": "Skoda",
+"modelo": "Kamiq",
+"version": "",
+"anio": 2022,
+"km": 107687,
+"precio": 15900.0,
+"combustible": "gasolina",
+"cambio": null,
+"etiqueta": null,
+"foto_url": "https://images.coches.com/_ccom_/84813ca4-e718-4ae2-88da-cb05efe4d191/a3086165-5dc8-4906-a921-1a20f98f75a1.jpg",
+"vendedor_tipo": null,
+"garantia_meses": null,
+"ubicacion": "Madrid",
+"puntuacion": 2.88,
+"pros": [
+"año 2022, dentro del rango preferente (2021+)"
+],
+"contras": [
+"kilometraje dentro del rango recomendado",
+"sin garantía especificada en el anuncio"
+],
+"explicacion": "Puntuación 2.9/5. A favor: Año 2022, dentro del rango preferente (2021+). En contra: Kilometraje dentro del rango recomendado; Sin garantía especificada en el anuncio.",
+"financiacion": {
+"oferta_vendedor": {
+"cuota_mensual": 14455.0,
+"meses": 72,
+"nota": "Tal como la indica el anuncio"
+},
+"mercado_medio": {
+"cuota_mensual": 226.14,
+"entrada": 3180.0,
+"meses": 72,
+"tae": 0.085,
+"nota": "Supuesto: TAE 8.5%, entrada 20%"
+},
+"prestamo_familiar": {
+"cuota_mensual": 241.58,
+"entrada": 0,
+"meses": 72,
+"interes_anual": 0.03,
+"capital_pendiente_al_final": 0,
+"nota": "Supuesto: interés 3% anual, sin entrada, cuota fija que amortiza capital e intereses a 72 meses (queda liquidado)"
+}
+},
+"nuevo_hoy": false,
+"bajada_precio": false,
+"precio_anterior": null,
+"primer_visto": "2026-11-07T11:49:38.341638+00:00"
+},
+{
 "url": "https://www.ocasionplus.com/coches-segunda-mano/skoda-kodiaq-15-tsi-ambition-4x2-dsg-con-116901km-2019-c04grqaa",
 "web_id": "ocasionplus",
 "modelo_id": "skoda_kodiaq",
@@ -3635,7 +3633,7 @@
 "vendedor_tipo": "profesional",
 "garantia_meses": null,
 "ubicacion": "Madrid - Alcobendas",
-"puntuacion": 2.75,
+"puntuacion": 2.7,
 "pros": [
 "cambio automatico, el recomendado para este modelo",
 "vendedor profesional"
@@ -3644,7 +3642,7 @@
 "kilometraje dentro del rango recomendado",
 "sin garantía especificada en el anuncio"
 ],
-"explicacion": "Puntuación 2.8/5. A favor: Cambio automatico, el recomendado para este modelo; Vendedor profesional. En contra: Kilometraje dentro del rango recomendado; Sin garantía especificada en el anuncio.",
+"explicacion": "Puntuación 2.7/5. A favor: Cambio automatico, el recomendado para este modelo; Vendedor profesional. En contra: Kilometraje dentro del rango recomendado; Sin garantía especificada en el anuncio.",
 "financiacion": {
 "oferta_vendedor": {
 "cuota_mensual": 360.0,
